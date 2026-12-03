@@ -1,7 +1,6 @@
 # groove - Login & Registration System (PHP)
 
-Figma design: https://www.figma.com/design/Ev9em0BbSXT04W3lsIN6Tn/Untitled?node-id=3-2&p=f&t=i6lrthT0kQVfg3eq-0
-
+[Figma Design](https://www.figma.com/design/Ev9em0BbSXT04W3lsIN6Tn/Untitled?node-id=3-2&t=lzKn97hO0yEYCx7q-1)
 ## Run it
 1. Install PHP 8+ (or XAMPP and put this folder in `htdocs`).
 2. In this folder run: `php -S localhost:8000`
