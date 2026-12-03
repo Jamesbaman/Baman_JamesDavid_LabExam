@@ -15,4 +15,4 @@ Figma design: https://www.figma.com/design/Ev9em0BbSXT04W3lsIN6Tn/Untitled?node-
 - Dashboard shown after login, with logout
 
 ## Screen recording
-Add your recording to this repo, e.g. `demo.mp4`.
+Check `demo.mp4` for the short demo of the website.
